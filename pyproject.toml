@@ -1,0 +1,18 @@
+[project]
+name = "edupath-ai"
+version = "0.1.0"
+description = "A personalized career and learning roadmap planner"
+requires-python = ">=3.13"
+dependencies = [
+    "streamlit>=1.68.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ty",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
